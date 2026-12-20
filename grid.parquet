@@ -1,3 +1,0 @@
-import numpy as np
-grid["plon"] = (np.floor(grid.lon * 10) / 10 + 0.05).round(2)
-grid["plat"] = (np.floor(grid.lat * 10) / 10 + 0.05).round(2)
