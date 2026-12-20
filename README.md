@@ -15,7 +15,7 @@ at the gauge I opened. Google describes its urban flash-flood model as excluding
 dam and levee failures, and the 2015 flood was made worse by a release from the
 Chembarambakkam reservoir.
 
-**Gap:** neighborhood-scale, locally validated flood risk for Chennai, using open
+Gap: neighborhood-scale, locally validated flood risk for Chennai, using open
 data and open code, with rainfall-intensity and reservoir information, and alerts
 adapted to a local organization's needs.
 
