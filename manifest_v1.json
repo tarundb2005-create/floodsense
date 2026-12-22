@@ -1,0 +1,85 @@
+{
+  "dataset": "features_v1",
+  "git_commit": "c2afe005d1a802cf029d81920499a5a97a9c4508",
+  "pandas": "3.1.2",
+  "land_mask": "wc_water_frac < 0.5 (1,132 cells)",
+  "sources": {
+    "rain": "NASA/GPM_L3/IMERG_V07 precipitation, 63 pixels, 2015-01-01..2026-11-30",
+    "soil": "NASA/SMAP/SPL4SMGP/008 sm_surface, sm_rootzone, 50 pixels, 2015-04-01..2026-10-31",
+    "static": "USGS/SRTMGL1_003, ESA/WorldCover/v200, JRC/GSW1_4/GlobalSurfaceWater"
+  },
+  "files": {
+    "year=2015": {
+      "rows": 311300,
+      "content_sha256": "728cdaba998f4a95b6743be72188d8846c9c439b2075b75e5d22e8084bfe0e1c",
+      "date_min": "2015-04-01",
+      "date_max": "2015-12-31"
+    },
+    "year=2016": {
+      "rows": 414312,
+      "content_sha256": "34886938496b9ac78de70beef340acb30273e5f4d695223991589f7eb180c2b9",
+      "date_min": "2016-01-01",
+      "date_max": "2016-12-31"
+    },
+    "year=2017": {
+      "rows": 413180,
+      "content_sha256": "c48234f31f6b5e5674b72822c33ebde52ae4ebcbcc24ff27d461c2cf1cf2b7dc",
+      "date_min": "2017-01-01",
+      "date_max": "2017-12-31"
+    },
+    "year=2018": {
+      "rows": 413180,
+      "content_sha256": "ae6bf484c21c34090523e4acde741484928ee2b69f4749780aea18513a3c9b10",
+      "date_min": "2018-01-01",
+      "date_max": "2018-12-31"
+    },
+    "year=2019": {
+      "rows": 413180,
+      "content_sha256": "f73c6435598d455b5c1615c83ec48b48c33577564cafd27e81631677ad3569dc",
+      "date_min": "2019-01-01",
+      "date_max": "2019-12-31"
+    },
+    "year=2020": {
+      "rows": 414312,
+      "content_sha256": "faab44180c81c0999e46629314a24eb10449be7337eb91229dc41ff2b0544df8",
+      "date_min": "2020-01-01",
+      "date_max": "2020-12-31"
+    },
+    "year=2021": {
+      "rows": 413180,
+      "content_sha256": "f5e8250b984f2befe2684b9aa6e570e204efeb2841696faab3ee9ce30cd2df85",
+      "date_min": "2021-01-01",
+      "date_max": "2021-12-31"
+    },
+    "year=2022": {
+      "rows": 413180,
+      "content_sha256": "734dc056b53069291735b8269db51b55d3daefc64d53a8d9057021196656976a",
+      "date_min": "2022-01-01",
+      "date_max": "2022-12-31"
+    },
+    "year=2023": {
+      "rows": 413180,
+      "content_sha256": "7d668c4237029a9cd4a34891e96015e625f2993620de2f68d5700d7851b37a6b",
+      "date_min": "2023-01-01",
+      "date_max": "2023-12-31"
+    },
+    "year=2024": {
+      "rows": 414312,
+      "content_sha256": "78d928eb14898c9c970c2992ee023e13e7138d7d92ad6a3b3fc2306a577067ba",
+      "date_min": "2024-01-01",
+      "date_max": "2024-12-31"
+    },
+    "year=2025": {
+      "rows": 413180,
+      "content_sha256": "619b8d0fe7c3b25264ae71a7a6892d4d10e0892e6f22301d7450c715c461b986",
+      "date_min": "2025-01-01",
+      "date_max": "2025-12-31"
+    },
+    "year=2026": {
+      "rows": 344128,
+      "content_sha256": "f38884b7c54dd5b697fde59d5f19020d0be445c73c43bd21cbccc8a92b7f44ac",
+      "date_min": "2026-01-01",
+      "date_max": "2026-10-31"
+    }
+  }
+}
