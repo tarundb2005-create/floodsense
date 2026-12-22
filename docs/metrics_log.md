@@ -13,3 +13,7 @@
 Pixel-level IMERG pull (63 pixels × 31 days, Dec 2023) reproduces Week 1 region means: Dec 3 = 103.0 mm, Dec 4 = 124.8 mm (Week 1: 101.9, 124.6).
 
 IMERG pixel-level daily rainfall, 63 pixels, 2015-01-01 to 2026-11-30: 274,176 rows, 0 nulls, 0 negatives, all 4,352 dates complete. Dec 2026 not yet available in Earth Engine. Earth Engine quota used: [fill in from the Cloud console].
+
+SMAP L4 (SPL4SMGP v008) sm_surface and sm_rootzone, daily mean of 3-hourly images, sampled at the 63 IMERG pixel centers: 50 land pixels have data, 13 coastal and sea pixels are empty. Dec 2023 behaves as expected. The satellite instrument had outages (19 Jun to 23 Jul 2019, 6 Aug to 20 Sep 2022), when the product is model-only.
+
+SMAP L4 soil moisture (sm_surface, sm_rootzone), 50 land pixels, 2015-04-01 to 2026-10-31: 211,600 rows, 0 nulls, all 4,232 dates complete. 13 coastal and sea pixels have no data (4 of them at lon 80.25, lat 12.65 to 12.95; cells there will use nearest-pixel values with a smap_filled flag). Instrument outages: 19 Jun to 23 Jul 2019 and 6 Aug to 20 Sep 2022 are model-only.
