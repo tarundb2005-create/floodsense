@@ -1,9 +1,40 @@
-# floodsense# FloodSense (Chennai)
+# FloodSense | Chennai flood risk
 
-An open, reproducible flood-risk forecasting pipeline for the Chennai metropolitan
-region (Chennai, Tiruvallur, Chengalpattu and Kancheepuram districts). It combines
-satellite rainfall, soil moisture and terrain, and is validated on the 2015, 2020,
-2021 and 2023 flood events.
+Can satellite rainfall distinguish a flood from an unusually wet day in Chennai? This project compares historical rainfall with documented floods before training a forecasting model.
+
+**Current stage** · Historical data checks. The model, dashboard and alerts are planned. There is no live forecast service.
+
+## Data flow
+
+```mermaid
+flowchart TD
+    A[IMERG rainfall] --> B[Daily regional totals]
+    C[Documented events] --> D[Compare rainfall with event dates]
+    B --> D
+    D -.-> E[Planned training data]
+    F[H3 grid and terrain] -.-> E
+    E -.-> G[Planned time-based evaluation]
+```
+
+## Check the event catalog
+
+Run this in Python 3 from the repository root. No Earth Engine credentials are needed.
+
+```python
+import csv
+from datetime import date
+with open("docs/events.csv", encoding="utf-8-sig", newline="") as file:
+    rows = list(csv.DictReader(file))
+assert rows and len({r["event_id"] for r in rows}) == len(rows)
+for r in rows:
+    assert r["event_id"] and r["verified"] == "yes"
+    assert date.fromisoformat(r["start_date"]) <= date.fromisoformat(r["end_date"])
+    sources = {r["source_1"], r["source_2"]}
+    assert len(sources) == 2 and all(s.startswith("https://") for s in sources)
+print(len(rows), "event records passed")
+```
+
+**Observed result** · Three records passed (2015, 2021 and 2023). This checks record structure and source URLs. It does not open the links or measure forecast accuracy. The 2020 rainfall comparison below has no matching row in [events.csv](docs/events.csv).
 
 ## Why this project
 
@@ -27,7 +58,7 @@ H3 grid at resolution 7 over a bounding box of lon 79.7 to 80.4 and
 lat 12.6 to 13.5: 1,373 cells (about 5 km2 each). Sea cells will be filtered out
 using land-cover data.
 
-## Data
+## Data sources and planned layers
 
 - NASA GPM IMERG: rainfall (via Google Earth Engine)
 - NASA SMAP: soil moisture
@@ -61,7 +92,7 @@ pipelines/     ingest/ and features/ (grid, rainfall pull)
 tests/         tests (leakage checks planned)
 ```
 
-## Setup
+## Earth Engine setup
 
 ```
 python -m venv .venv
