@@ -19,3 +19,5 @@ SMAP L4 (SPL4SMGP v008) sm_surface and sm_rootzone, daily mean of 3-hourly image
 SMAP L4 soil moisture (sm_surface, sm_rootzone), 50 land pixels, 2015-04-01 to 2026-10-31: 211,600 rows, 0 nulls, all 4,232 dates complete. 13 coastal and sea pixels have no data (4 of them at lon 80.25, lat 12.65 to 12.95; cells there will use nearest-pixel values with a smap_filled flag). Instrument outages: 19 Jun to 23 Jul 2019 and 6 Aug to 20 Sep 2022 are model-only.
 
 Land mask: wc_water_frac < 0.5 keeps 1,132 of 1,373 cells. 12 of the dropped cells are above 2 m elevation and mostly water (likely reservoirs, lakes and coastal creeks, including what appear to be Chembarambakkam and Puzhal); saved in docs/water_bodies_inland.csv. Their water extent over time is a candidate reservoir-state feature. elev_min excluded: cells show implausible minima (down to -42 m) in a coastal plain.
+
+features_v1: 1,132 land cells × 4,232 days = 4,790,624 rows (2015-04-01 to 2026-10-31); rebuild from raw files matches manifest_v1.json (content hashes), pytest 1 passed in 21 s.
